@@ -163,7 +163,7 @@
       return '<article class="p-card" data-pid="' + esc(p.id) + '">' +
         '<div class="p-thumb" data-qv="' + esc(p.id) + '" role="button" tabindex="0" aria-label="Quick view ' + esc(p.title) + '">' +
           '<div class="p-badges">' + badgeHtml + '</div>' +
-          '<img src="' + esc(p.image) + '" alt="' + esc(p.title) + '" loading="lazy" />' +
+          '<img src="' + esc(p.image) + '" alt="' + esc(p.title) + '" />' +
         '</div>' +
         '<div class="p-meta">' +
           '<span class="p-group">' + esc(p.group) + '</span>' +

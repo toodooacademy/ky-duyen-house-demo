@@ -345,7 +345,7 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 }
 .stage-card.tall {
   grid-row: span 2;
-  justify-content: space-between;
+  justify-content: flex-start;
   background: linear-gradient(180deg, #ffffff 0%, #faf6f0 100%);
   animation: gentleFloat 6s ease-in-out infinite;
 }
@@ -369,7 +369,9 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
   overflow: hidden;
 }
 .stage-card.tall .stage-media {
-  aspect-ratio: 4 / 5;
+  flex: 1;
+  min-height: 220px;
+  aspect-ratio: auto;
 }
 .stage-media img {
   width: 100%;
