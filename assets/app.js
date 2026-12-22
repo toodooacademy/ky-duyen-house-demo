@@ -1,69 +1,69 @@
-/* Ky Duyen House — Storefront Interactivity */
+/* Ky Duyen House — Luxury Flagship Interactivity */
 (function () {
   var PRODUCTS = window.KDH_PRODUCTS || [];
   var FREE_SHIP_THRESHOLD = 150;
-  var CART_KEY = "kdh_demo_bag_v1";
+  var CART_KEY = "kdh_demo_bag_v2";
 
   var I18N = {
     en: {
-      announce: "Free U.S. shipping on qualifying orders over $150 · Fountain Valley, CA",
+      announce: "Complimentary U.S. shipping on qualifying orders $150+ · Fountain Valley Flagship",
       navShop: "Shop",
-      navCollections: "Collections",
+      navCollections: "Lookbook",
       navBundles: "Value Sets",
       navVideos: "Videos",
       navBoutique: "Boutique",
-      eyebrow: "Fountain Valley Boutique · Est. 2006",
-      heroTitle: "Wellness &amp; Beauty,<br><em>Thoughtfully Curated.</em>",
-      heroLead: "Authentic Japanese, Korean, and U.S. wellness supplements, clinical skincare, Golden Nest bird’s nest, and CANMAKE Tokyo makeup — hand-selected for families since 2006.",
+      eyebrow: "Fountain Valley Luxury Boutique · Est. 2006",
+      heroTitle: "Radiance &amp; Longevity,<br><em>Curated Since 2006.</em>",
+      heroLead: "Discover authentic Japanese longevity supplements, marine collagen, Grade AAA Golden Nest bird’s nest, clinical skincare, and CANMAKE Tokyo beauty — curated for luminous living.",
       heroCta1: "Shop Best Sellers",
-      heroCta2: "Explore Collections",
+      heroCta2: "Explore Lookbook",
       stat1Num: "Since 2006",
-      stat1Lbl: "Trusted in Orange County",
+      stat1Lbl: "Fountain Valley, CA",
       stat2Num: "$150+",
       stat2Lbl: "Free U.S. Shipping",
       stat3Num: "30-Day",
-      stat3Lbl: "Unopened Return Policy",
+      stat3Lbl: "Unopened Returns",
       bag: "Bag",
-      colKicker: "Curated Departments",
-      colTitle: "Shop by Collection",
-      colSub: "Explore Ky Duyen House’s signature wellness formulas, clinical skincare, luxury Golden Nest, and Japanese beauty favorites.",
-      shopKicker: "Full Catalog",
+      colKicker: "Editorial Lookbook",
+      colTitle: "Curated Beauty &amp; Wellness Rituals",
+      colSub: "Four signature worlds of Ky Duyen House — click any ritual to explore its full collection.",
+      shopKicker: "The Flagship Collection",
       shopTitle: "Best Sellers &amp; Featured Essentials",
-      shopSub: "Every product, price, and multi-bottle value bundle straight from Ky Duyen House.",
-      searchPh: "Search NMN, Fucoidan, Collagen, CANMAKE…",
-      addBag: "Add to Bag",
-      added: "Added to bag",
-      emptyBag: "Your shopping bag is empty. Add a wellness essential or beauty favorite to get started.",
+      shopSub: "Authentic products, real Fountain Valley boutique pricing, and exclusive multi-bottle savings.",
+      searchPh: "Search NMN, Fucoidan, Collagen, Golden Nest, CANMAKE…",
+      addBag: "+ Add to Bag",
+      added: "Added to your bag",
+      emptyBag: "Your shopping bag is currently empty. Add a wellness or beauty favorite to begin.",
       checkoutBtn: "Continue to Demo Checkout",
       checkoutDone: "Demo order summary saved! To place a live order, call (714) 585-3695 or visit kyduyenhouse.com."
     },
     vi: {
       announce: "Miễn phí giao hàng tại Hoa Kỳ cho đơn từ $150 (sản phẩm áp dụng) · Fountain Valley, CA",
       navShop: "Sản Phẩm",
-      navCollections: "Danh Mục",
+      navCollections: "Bộ Sưu Tập",
       navBundles: "Ưu Đãi Combo",
       navVideos: "Video",
       navBoutique: "Cửa Hàng",
       eyebrow: "Cửa Hàng Fountain Valley · Từ Năm 2006",
-      heroTitle: "Sức Khỏe &amp; Sắc Đẹp,<br><em>Tuyển Chọn Tinh Tế.</em>",
-      heroLead: "Thực phẩm chức năng Nhật Bản, Hàn Quốc &amp; Hoa Kỳ, mỹ phẩm dưỡng da chuyên sâu, Yến Sào Golden Nest và trang điểm CANMAKE Nhật Bản — đồng hành cùng gia đình Việt từ năm 2006.",
+      heroTitle: "Sức Khỏe &amp; Sắc Đẹp,<br><em>Tuyển Chọn Thượng Hạng.</em>",
+      heroLead: "Khám phá thực phẩm chức năng Nhật Bản, Collagen biển, Yến Sào Golden Nest hạng AAA, mỹ phẩm dưỡng da chuyên sâu và trang điểm CANMAKE Tokyo chính hãng từ năm 2006.",
       heroCta1: "Xem Sản Phẩm Bán Chạy",
-      heroCta2: "Khám Phá Danh Mục",
+      heroCta2: "Khám Phá Bộ Sưu Tập",
       stat1Num: "Từ 2006",
-      stat1Lbl: "Uy Tín Tại Orange County",
+      stat1Lbl: "Fountain Valley, CA",
       stat2Num: "$150+",
-      stat2Lbl: "Miễn Phí Giao Hàng Mỹ",
+      stat2Lbl: "Miễn Phí Giao Hàng",
       stat3Num: "30 Ngày",
       stat3Lbl: "Đổi Trả Nguyên Seal",
       bag: "Giỏ Hàng",
-      colKicker: "Danh Mục Nổi Bật",
-      colTitle: "Mua Sắm Theo Bộ Sưu Tập",
-      colSub: "Khám phá các dòng chăm sóc sức khỏe, dưỡng da, Yến Sào Golden Nest và mỹ phẩm Nhật Bản chính hãng.",
+      colKicker: "Bộ Sưu Tập Nổi Bật",
+      colTitle: "Bí Quyết Dưỡng Nhan &amp; Sức Khỏe",
+      colSub: "Bốn danh mục tinh hoa tại Ky Duyen House — chọn danh mục để xem trọn bộ sản phẩm.",
       shopKicker: "Cửa Hàng Trực Tuyến",
       shopTitle: "Sản Phẩm Bán Chạy &amp; Nổi Bật",
-      shopSub: "Đầy đủ mức giá thật và các gói mua tặng đặc biệt tại Ky Duyen House.",
-      searchPh: "Tìm NMN, Fucoidan, Collagen, CANMAKE…",
-      addBag: "Thêm Vào Giỏ",
+      shopSub: "Đầy đủ sản phẩm thật, giá chính thức và các gói mua tặng đặc biệt.",
+      searchPh: "Tìm NMN, Fucoidan, Collagen, Yến Sào, CANMAKE…",
+      addBag: "+ Thêm Vào Giỏ",
       added: "Đã thêm vào giỏ hàng",
       emptyBag: "Giỏ hàng của bạn đang trống. Hãy chọn sản phẩm yêu thích để bắt đầu.",
       checkoutBtn: "Xem Tóm Tắt Đơn Hàng (Demo)",
@@ -163,7 +163,8 @@
       return '<article class="p-card" data-pid="' + esc(p.id) + '">' +
         '<div class="p-thumb" data-qv="' + esc(p.id) + '" role="button" tabindex="0" aria-label="Quick view ' + esc(p.title) + '">' +
           '<div class="p-badges">' + badgeHtml + '</div>' +
-          '<img src="' + esc(p.image) + '" alt="' + esc(p.title) + '" />' +
+          '<img src="' + esc(p.image) + '?v=20261221v2" alt="' + esc(p.title) + '" />' +
+          '<span class="p-qv-pill">Quick View</span>' +
         '</div>' +
         '<div class="p-meta">' +
           '<span class="p-group">' + esc(p.group) + '</span>' +
@@ -221,7 +222,7 @@
       if (!p) return "";
       subtotal += p.price * entry.qty;
       return '<div class="bag-item">' +
-        '<img src="' + esc(p.image) + '" alt="' + esc(p.title) + '" />' +
+        '<img src="' + esc(p.image) + '?v=20261221v2" alt="' + esc(p.title) + '" />' +
         '<div><h4>' + esc(p.title) + '</h4>' +
           '<div class="p-price-row" style="padding-top:0"><span class="p-price" style="font-size:0.9rem">' + fmt(p.price) + '</span>' +
           (p.regularPrice ? '<span class="p-reg">' + fmt(p.regularPrice) + '</span>' : "") + '</div>' +
@@ -245,9 +246,9 @@
     if (shipFill) shipFill.style.width = pct + "%";
     if (shipText) {
       if (subtotal >= FREE_SHIP_THRESHOLD) {
-        shipText.innerHTML = "<strong>Unlocked:</strong> Free U.S. Shipping on qualifying items!";
+        shipText.innerHTML = "<strong>Unlocked:</strong> Complimentary U.S. Shipping on qualifying items!";
       } else {
-        shipText.innerHTML = "Add <strong>" + fmt(FREE_SHIP_THRESHOLD - subtotal) + "</strong> more for Free U.S. Shipping ($150+ on selected items).";
+        shipText.innerHTML = "Add <strong>" + fmt(FREE_SHIP_THRESHOLD - subtotal) + "</strong> more for Complimentary U.S. Shipping ($150+).";
       }
     }
   }
@@ -261,10 +262,10 @@
     if (!modal || !box) return;
     var saveAmt = p.regularPrice ? Math.round(p.regularPrice - p.price) : 0;
     box.innerHTML = '<div class="qv-grid">' +
-      '<div class="qv-media"><img src="' + esc(p.image) + '" alt="' + esc(p.title) + '" /></div>' +
-      '<div><span class="stage-tag">' + esc(p.group) + '</span>' +
+      '<div class="qv-media"><img src="' + esc(p.image) + '?v=20261221v2" alt="' + esc(p.title) + '" /></div>' +
+      '<div><span class="glass-tag gold">' + esc(p.group) + '</span>' +
         '<h3 class="qv-title">' + esc(p.title) + '</h3>' +
-        '<div class="p-price-row" style="margin-bottom:12px"><span class="p-price" style="font-size:1.35rem">' + fmt(p.price) + '</span>' +
+        '<div class="p-price-row" style="margin-bottom:12px"><span class="p-price" style="font-size:1.38rem">' + fmt(p.price) + '</span>' +
         (p.regularPrice ? '<span class="p-reg" style="font-size:0.95rem">' + fmt(p.regularPrice) + '</span>' : "") +
         (saveAmt > 0 ? '<span class="p-badge sale">Save $' + saveAmt + '</span>' : "") + '</div>' +
         (p.bundle ? '<div class="p-bundle" style="margin-bottom:12px">' + esc(p.bundle) + '</div>' : "") +
@@ -273,7 +274,7 @@
           '<div class="qty-box"><button type="button" id="qvDec" aria-label="Decrease">−</button><span id="qvQtyVal">1</span><button type="button" id="qvInc" aria-label="Increase">+</button></div>' +
           '<button type="button" class="btn btn-primary" id="qvAddBtn" style="flex:1">' + esc(I18N[lang].addBag) + '</button>' +
         '</div>' +
-        '<a href="' + esc(p.url) + '" target="_blank" rel="noopener" style="font-size:0.82rem;color:var(--gold-deep);font-weight:600">View original listing on kyduyenhouse.com ↗</a>' +
+        '<a href="' + esc(p.url) + '" target="_blank" rel="noopener" style="font-size:0.82rem;color:var(--rose);font-weight:600">View original listing on kyduyenhouse.com ↗</a>' +
       '</div></div>';
     modal.hidden = false;
     document.body.style.overflow = "hidden";
@@ -311,7 +312,7 @@
     var modal = document.getElementById("videoModal");
     var box = document.getElementById("videoContent");
     if (!modal || !box) return;
-    box.innerHTML = '<h3 style="margin:0 36px 14px 0;font-family:var(--font-serif);font-size:1.5rem">' + esc(title) + '</h3>' +
+    box.innerHTML = '<h3 style="margin:0 36px 14px 0;font-family:var(--font-serif);font-size:1.55rem">' + esc(title) + '</h3>' +
       '<iframe class="video-frame" src="https://www.youtube.com/embed/' + esc(ytId) + '?autoplay=1" title="' + esc(title) + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
     modal.hidden = false;
     document.body.style.overflow = "hidden";
