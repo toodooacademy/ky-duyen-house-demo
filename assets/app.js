@@ -163,7 +163,7 @@
       return '<article class="p-card" data-pid="' + esc(p.id) + '">' +
         '<div class="p-thumb" data-qv="' + esc(p.id) + '" role="button" tabindex="0" aria-label="Quick view ' + esc(p.title) + '">' +
           '<div class="p-badges">' + badgeHtml + '</div>' +
-          '<img src="' + esc(p.image) + '?v=20261221v2" alt="' + esc(p.title) + '" />' +
+          '<img src="' + esc(p.image) + '?v=20261221v3" alt="' + esc(p.title) + '" />' +
           '<span class="p-qv-pill">Quick View</span>' +
         '</div>' +
         '<div class="p-meta">' +
@@ -222,7 +222,7 @@
       if (!p) return "";
       subtotal += p.price * entry.qty;
       return '<div class="bag-item">' +
-        '<img src="' + esc(p.image) + '?v=20261221v2" alt="' + esc(p.title) + '" />' +
+        '<img src="' + esc(p.image) + '?v=20261221v3" alt="' + esc(p.title) + '" />' +
         '<div><h4>' + esc(p.title) + '</h4>' +
           '<div class="p-price-row" style="padding-top:0"><span class="p-price" style="font-size:0.9rem">' + fmt(p.price) + '</span>' +
           (p.regularPrice ? '<span class="p-reg">' + fmt(p.regularPrice) + '</span>' : "") + '</div>' +
@@ -262,7 +262,7 @@
     if (!modal || !box) return;
     var saveAmt = p.regularPrice ? Math.round(p.regularPrice - p.price) : 0;
     box.innerHTML = '<div class="qv-grid">' +
-      '<div class="qv-media"><img src="' + esc(p.image) + '?v=20261221v2" alt="' + esc(p.title) + '" /></div>' +
+      '<div class="qv-media"><img src="' + esc(p.image) + '?v=20261221v3" alt="' + esc(p.title) + '" /></div>' +
       '<div><span class="glass-tag gold">' + esc(p.group) + '</span>' +
         '<h3 class="qv-title">' + esc(p.title) + '</h3>' +
         '<div class="p-price-row" style="margin-bottom:12px"><span class="p-price" style="font-size:1.38rem">' + fmt(p.price) + '</span>' +
